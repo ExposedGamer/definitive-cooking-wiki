@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "III",
+    "IFG",
+    "SSS"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "F": "minecraft:furnace",
+    "G": "minecraft:glass_pane",
+    "S": "minecraft:smooth_stone_slab"
+  },
+  "result": {
+    "id": "physicooking:coffee_machine",
+    "count": 1
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "physicooking:bell_pepper"
+  ],
+  "result": {
+    "count": 2,
+    "id": "physicooking:bell_pepper_seeds"
+  }
+}

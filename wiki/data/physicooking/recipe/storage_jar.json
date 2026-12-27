@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " W ",
+  "G G",
+  "GGG"
+ ],
+ "key": {
+  "G": "minecraft:glass",
+  "W": "#minecraft:wool"
+ },
+ "result": {
+  "id": "physicooking:storage_jar",
+  "count": 2
+ }
+}

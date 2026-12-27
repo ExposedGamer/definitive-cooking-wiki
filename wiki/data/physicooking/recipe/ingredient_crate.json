@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PSP",
+    "PIP",
+    "PCP"
+  ],
+  "key": {
+    "P": "#minecraft:planks",
+    "S": "#minecraft:wooden_slabs",
+    "I": "minecraft:item_frame",
+    "C": "minecraft:chest"
+  },
+  "result": {
+    "id": "physicooking:ingredient_crate",
+    "count": 2
+  }
+}

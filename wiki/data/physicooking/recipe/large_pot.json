@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "IPI",
+    "ICI"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "P": "physicooking:small_pot",
+    "C": "minecraft:copper_ingot"
+  },
+  "result": {
+    "id": "physicooking:large_pot",
+    "count": 1
+  }
+}

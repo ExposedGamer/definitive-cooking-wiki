@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ISI",
+    "PPP"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "S": "minecraft:stone",
+    "P": "#minecraft:planks"
+  },
+  "result": {
+    "id": "physicooking:knife_sharpener",
+    "count": 1
+  }
+}

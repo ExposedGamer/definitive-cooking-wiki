@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "physicooking:corn"
+  ],
+  "result": {
+    "count": 3,
+    "id": "physicooking:corn_seeds"
+  }
+}

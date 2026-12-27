@@ -1,0 +1,18 @@
+{
+  "getting_started.mdx": {
+    "name": "Getting Started",
+    "icon": "Rocket"
+  },
+  "first_meal.mdx": {
+    "name": "First Meal",
+    "icon": "ChefHat"
+  },
+  "controls.mdx": {
+    "name": "Controls",
+    "icon": "MousePointerClick"
+  },
+  "faq.mdx": {
+    "name": "FAQ",
+    "icon": "CircleHelp"
+  }
+}

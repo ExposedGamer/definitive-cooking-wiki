@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SNS",
+    "PPP"
+  ],
+  "key": {
+    "S": "minecraft:stick",
+    "N": "minecraft:iron_nugget",
+    "P": "#minecraft:planks"
+  },
+  "result": {
+    "id": "physicooking:wall_utensil_rack",
+    "count": 1
+  }
+}

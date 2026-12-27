@@ -1,0 +1,10 @@
+summary = "Hands-on cooking: chop, stir, fry, bake and serve everything right on your counter."
+layout = ["description", "gallery", "navigation", "links"]
+featured = ["$getting_started", "$first_meal", "+pizza", "+stove"]
+
+[sections.description]
+body = '''
+**Definitive Cooking** turns cooking into something you do with your hands. There is no crafting screen for the food: you cut on the board, stir in the pot, flip in the skillet and plate the dish yourself.
+
+It is calm by design. No timers rushing you, no customers waiting. Start with [$getting_started] and then cook your [$first_meal].
+'''

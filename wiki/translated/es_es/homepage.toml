@@ -1,0 +1,10 @@
+summary = "Cocina con tus manos: corta, remueve, fríe, hornea y sirve todo en tu propia encimera."
+layout = ["description", "gallery", "navigation", "links"]
+featured = ["$getting_started", "$first_meal", "+pizza", "+stove"]
+
+[sections.description]
+body = '''
+**Definitive Cooking** convierte la cocina en algo que haces con las manos. La comida no tiene pantalla de fabricación: cortas en la tabla, remueves la olla, das la vuelta en la sartén y sirves el plato tú mismo.
+
+Es un mod tranquilo. Nadie te mete prisa y no hay clientes esperando. Empieza por [$getting_started] y luego prepara tu [$first_meal].
+'''
