@@ -1,6 +1,4 @@
 summary = "Cocina con tus manos: corta, remueve, fríe, hornea y sirve todo en tu propia encimera."
-layout = ["description", "gallery", "navigation", "links"]
-featured = ["$getting_started", "$first_meal", "+pizza", "+stove"]
 
 [sections.description]
 body = '''
